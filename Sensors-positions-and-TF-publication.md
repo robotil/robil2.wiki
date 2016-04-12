@@ -1,0 +1,1 @@
+Sensors installation positions on the real BobCat platform :
