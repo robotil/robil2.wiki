@@ -30,7 +30,7 @@ Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.
 * OCU displays map, with the bobcat represented as an arrow. 
 * The field "ROS Bridge:" shows connected.
 
-# System Sanity  
+# System Sanity (short)
 ## How To:  
 In the OCU, construct an itinerary by setting points on the map.  
 ## Expected Results:  
@@ -38,13 +38,15 @@ In the OCU, construct an itinerary by setting points on the map.
 1. The arrow that represents the bobcat moves according to the way-points.
 1. The bobcat moves accordingly, in gazebo.  
 
-# Navigation
+# System Sanity (long)
 In this stage we want to check the navigation's quality by providing a goal to the robot and observe the robot's behaviour:
 * Ibeo raw data matches map data in RVIZ.
 * Correct data published on topics: "/LLC/EFFORTS/Throttle", "/LLC/EFFORTS/Steering".
-* Correct messages on the platform in RQT: "/gazebo/model_states" (displayed as "/RQT_platform_velocity_monitor/linear", "/RQT_platform_velocity_monitor/angular").
-## How To:  
-After simulation and robot are up and running, launch the following files:  
+* Correct messages on the platform in RQT: "/gazebo/model_states" (displayed as "/RQT_platform_velocity_monitor/linear", "/RQT_platform_velocity_monitor/angular").  
+
+Repeat this stage twice. First without obstacles and then with a few.
+## How To: 
+After simulation and robot are up and running, launch the following files:
 * RVIZ  
 `roslaunch robil2rviz WPD_test.launch`
 * RQT  
