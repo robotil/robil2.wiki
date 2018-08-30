@@ -44,4 +44,6 @@ After simulation and robot are up and running, launch the following files:
 * RVIZ  
 `roslaunch robil2rviz WPD_test.launch`
 * RQT  
-`roslaunch robil2rqt LLC_test.launch`
+`roslaunch robil2rqt LLC_test.launch`  
+* In RVIZ, select "2D Nav Goal" and pin a goal on the RVIZ map.  
+## Expected Results:  
