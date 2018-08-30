@@ -1,8 +1,8 @@
 Those are the tests that are performed on ROBIL when getting a new version.
 
 # Compilation
-להריץ catkin_make install אחרי שהורדנו את הגירסא העדכנית ביותר ובנוסף למחוק את .gazebo שנוצר אחרי בדיקה של גירסא.
-ללא שגיאות קומפילציה.
+After pulling version from git, go to the repository's directory and run:
+`catkin_make`
 ## OCU
 בשביל להריץ את השו"ב נעבור על השלבים הבאים:
 
