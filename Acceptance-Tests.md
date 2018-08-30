@@ -30,10 +30,18 @@ Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.
 * OCU displays map, with the bobcat represented as an arrow. 
 * The field "ROS Bridge:" shows connected.
 
-# Sanity Navigation Task  
+# System Sanity  
 ## How To:  
 In the OCU, construct an itinerary by setting points on the map.  
 ## Expected Results:  
 1. The mission status displays: "Loaded" -> "Pending" -> "Spooling" 
 1. The arrow that represents the bobcat moves according to the way-points.
-1. The bobcat moves accordingly, in gazebo.
+1. The bobcat moves accordingly, in gazebo.  
+
+# Navigation  
+## How To:  
+After simulation and robot are up and running, launch the following files:  
+* RVIZ  
+`roslaunch robil2rviz WPD_test.launch`
+* RQT  
+`roslaunch robil2rqt LLC_test.launch`
