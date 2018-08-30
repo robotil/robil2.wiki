@@ -2,6 +2,7 @@ Those are the tests that are performed on ROBIL when getting a new version.
 # Install ROBIL2
 See [RobilOCU](http://www.robil.org/trac_robil/wiki/RobilOCU)
 # Compilation
+## How To:
 After pulling version from git, go to the repository's directory and:
 1. Clean repository:
 `catkin_make clean`
@@ -9,6 +10,8 @@ After pulling version from git, go to the repository's directory and:
 `rm -rf build devel`
 1. Compile:
 `catkin_make install`
+## Expected Results:
+No compilation errors
 # Run
 1. Simulation:  
 On empty world: `roslaunch live_bobcat bobcat_tracked_empty_world.launch`  
