@@ -27,3 +27,4 @@ Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.
 * Simulation is open and we can see the bobcat on the terrain.
 * Robot is running without errors in the terminal.
 * OCU displays map with the bobcat and "ROS Bridge:" field shows connected.
+# Sanity Navigation Task:  
