@@ -1,5 +1,5 @@
 [Install Robil2](https://github.com/iosp/robil2/wiki/Acceptance-Tests#install-robil2)  
 [Compilation](https://github.com/iosp/robil2/wiki/Acceptance-Tests#compilation)  
 [Run](https://github.com/iosp/robil2/wiki/Acceptance-Tests#run)  
-[System Sanity](https://github.com/iosp/robil2/wiki/Acceptance-Tests#sanity-navigation-task)  
-[Navigation](https://github.com/iosp/robil2/wiki/Acceptance-Tests#navigation)
+[System Sanity (short)](https://github.com/iosp/robil2/wiki/Acceptance-Tests#system-sanity-short)  
+[System Sanity (long)](https://github.com/iosp/robil2/wiki/Acceptance-Tests#system-sanity-long)
