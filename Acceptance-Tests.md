@@ -10,14 +10,14 @@ After pulling version from git, go to the repository's directory and:
 1. Compile:
 `catkin_make install`
 # Run
-אחרי שהתקנו את השו"ב (או שכבר היה קיים במחשב) נריץ אותו ע"י הפקודות הבאות:
+1. Simulation:
+On empty world:
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 
-הרצת העולם: roslaunch live_bobcat bobcat_tracked_empty_world.launch
-
-הרצת המעטפת: roslaunch robil2conf frameworkInit.launch
-
-הרצת השו"ב: roslaunch ocu ocuServer.launch
-
-עכשיו ניתן לפתוח את השוב בזה שנפעיל את הקובץ: RobilOCU.html
-
+It is proper to try other worlds: for example on TestWorld4
+`roslaunch live_bobcat bobcat_tracked_TestWorld4.launch`
+1. Robot:
+`roslaunch robil2conf frameworkInit.launch`
+1. OCU:
+Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.
 
