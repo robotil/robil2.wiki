@@ -1,5 +1,6 @@
 Those are the tests that are performed on ROBIL when getting a new version.
-
+# Install ROBIL2
+See [RobilOCU](http://www.robil.org/trac_robil/wiki/RobilOCU)
 # Compilation
 After pulling version from git, go to the repository's directory and:
 1. Clean repository:
@@ -8,14 +9,7 @@ After pulling version from git, go to the repository's directory and:
 `rm -rf build devel`
 1. Compile:
 `catkin_make install`
-## OCU
-בשביל להריץ את השו"ב נעבור על השלבים הבאים:
-
-אם עמדת הבדיקות היא עמדה חדשה אז צריך ללחוץ על הקישור הבא: 
-
-http://www.robil.org/trac_robil/wiki/RobilOCU.
-
-
+# Run
 אחרי שהתקנו את השו"ב (או שכבר היה קיים במחשב) נריץ אותו ע"י הפקודות הבאות:
 
 הרצת העולם: roslaunch live_bobcat bobcat_tracked_empty_world.launch
