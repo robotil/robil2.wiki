@@ -1,8 +1,13 @@
 Those are the tests that are performed on ROBIL when getting a new version.
 
 # Compilation
-After pulling version from git, go to the repository's directory and run:
-`catkin_make`
+After pulling version from git, go to the repository's directory and:
+1. Clean repository:
+`catkin_make clean`
+1. Delete build and devel directories:
+`rm -rf build devel`
+1. Compile:
+`catkin_make install`
 ## OCU
 בשביל להריץ את השו"ב נעבור על השלבים הבאים:
 
