@@ -12,7 +12,7 @@ After pulling version from git, go to the repository's directory and:
 # Run
 1. Simulation:  
 On empty world: `roslaunch live_bobcat bobcat_tracked_empty_world.launch`  
-It is proper to try others worlds:  
+It is proper to try other worlds:  
 For example on TestWorld4 
 `roslaunch live_bobcat bobcat_tracked_TestWorld4.launch`
 1. Robot:  
