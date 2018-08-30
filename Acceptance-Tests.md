@@ -38,12 +38,16 @@ In the OCU, construct an itinerary by setting points on the map.
 1. The arrow that represents the bobcat moves according to the way-points.
 1. The bobcat moves accordingly, in gazebo.  
 
-# Navigation  
+# Navigation
+In this stage we want to check the navigation's quality by providing a goal to the robot and observe the robot's behaviour:  
+* Ibeo raw data matches map data in RVIZ.
+* Correct topics sent to the platform in RQT.
+* Correct messages 
 ## How To:  
 After simulation and robot are up and running, launch the following files:  
 * RVIZ  
 `roslaunch robil2rviz WPD_test.launch`
 * RQT  
 `roslaunch robil2rqt LLC_test.launch`  
-* In RVIZ, select "2D Nav Goal" and pin a goal on the RVIZ map.  
+* In RVIZ, select "2D Nav Goal" and pin goals on the RVIZ map in order t  
 ## Expected Results:  
