@@ -23,8 +23,17 @@ For example on TestWorld4
 `roslaunch robil2conf frameworkInit.launch`
 1. OCU:  
 Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.  
+**_Note_** You have to refresh the OCU each time the robot reboots.
 ## Expected Results:  
 * Simulation is open and we can see the bobcat on the terrain.
 * Robot is running without errors in the terminal.
-* OCU displays map with the bobcat and "ROS Bridge:" field shows connected.
-# Sanity Navigation Task:  
+* OCU displays map, with the bobcat represented as an arrow. 
+* The field "ROS Bridge:" shows connected.
+
+# Sanity Navigation Task  
+## How To:  
+In the OCU, construct an itinerary by setting points on the map.  
+## Expected Results:  
+1. The mission status displays: "Loaded" -> "Pending" -> "Spooling" 
+1. The arrow that represents the bobcat moves according to the way-points.
+1. The bobcat moves accordingly, in gazebo.
