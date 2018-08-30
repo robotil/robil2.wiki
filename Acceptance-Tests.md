@@ -10,14 +10,13 @@ After pulling version from git, go to the repository's directory and:
 1. Compile:
 `catkin_make install`
 # Run
-1. Simulation:
-On empty world:
-`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-
-It is proper to try other worlds: for example on TestWorld4
+1. Simulation:  
+On empty world: `roslaunch live_bobcat bobcat_tracked_empty_world.launch`  
+It is proper to try others worlds:  
+For example on TestWorld4 
 `roslaunch live_bobcat bobcat_tracked_TestWorld4.launch`
-1. Robot:
+1. Robot:  
 `roslaunch robil2conf frameworkInit.launch`
-1. OCU:
+1. OCU:  
 Open the file: $ROBIL2/src/Framework/ocu/src/RobilOCU.html on a browser.
 
