@@ -1,4 +1,5 @@
 # Navigation Commands
+This test will check the behaviour of the model isolated from the rest of the software.
 ## How To:
 1. After running simulation on an empty world:
 `roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
@@ -6,10 +7,14 @@
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT LLC:
 `roslaunch robil2rqt LLC_test.launch`
+Then:
+1. Publish with a 100 Hz frequency the following data:
+    1. Linear navigation: /LLC/EFFORTS/Throttle/data
+    1. Turning: /LLC/EFFORTS/Steering/data
+## Expected Results
+The bobcat behaves according the data inserted in the above topics.
 1. The relevant graphs are:
     1. RQT_platform_velocity_monitor/linear/data
     1. RQT_platform_velocity_monitor/angular/data
-1. Publish with a 100 Hz frequency the following data:
-    1. Linear navigation: LLC/efforts/throttle/data
-    1. Turning: LLC/efforts/steering/data
-## Expected Results
+    1. /LLC/EFFORTS/Steering/data
+    1. /LLC/EFFORTS/Throttle/data
