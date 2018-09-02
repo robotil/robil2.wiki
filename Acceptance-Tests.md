@@ -59,4 +59,15 @@ This test comes to check the validity of the TF tree.
 ## How To: 
 After simulation and robot are up and running, launch the following files:
 * RQT TF plugins   
-`rosrun rqt_tf_tree rqt_tf_tree`
+`rosrun rqt_tf_tree rqt_tf_tree`  
+## Expected Results:
+We should see the following relationships:
+1. world_gazebo --> WORLD  
+   world_gazebo --> body  
+1. WORLD  
+       1. WORLD --> ODOM  
+       1. ODOM --> ROBOT_CENTER  
+       1. ODOM --> GPS  
+       1. ODOM --> IBEO  
+       1. ODOM --> INS  
+       1. ODOM --> TRACKS_BOTTOM  
