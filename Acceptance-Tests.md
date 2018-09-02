@@ -53,4 +53,10 @@ After simulation and robot are up and running, launch the following files:
 `roslaunch robil2rqt LLC_test.launch`  
 * In RVIZ, select "2D Nav Goal" and pin goals on the RVIZ map.  
 ## Expected Results:  
-The robot moves according to the waypoints.
+The robot moves according to the way-points.
+# TF Tree
+This test comes to check the validity of the TF tree.
+## How To: 
+After simulation and robot are up and running, launch the following files:
+* RQT TF plugins   
+`rosrun rqt_tf_tree rqt_tf_tree`
