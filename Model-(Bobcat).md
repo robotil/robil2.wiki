@@ -1,7 +1,7 @@
 # Navigation Commands
 This test will check the behaviour of the model isolated from the rest of the software.
 ## How To:
-1. After running simulation on an empty world:
+1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
@@ -22,7 +22,7 @@ The bobcat behaves according the data inserted in the above topics.
 [Bag Files](https://www.dropbox.com/sh/w9ucsbrrd7fn3r7/AABMBTgDExg7ydt7wPraoz8ma?dl=0)
 
 ## How To:
-1. After running simulation on an empty world:
+1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
