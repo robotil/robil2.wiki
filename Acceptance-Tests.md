@@ -66,8 +66,24 @@ We should see the following relationships:
    world_gazebo --> body  
 1. WORLD  
        1. WORLD --> ODOM  
-       1. ODOM --> ROBOT_CENTER  
-       1. ODOM --> GPS  
-       1. ODOM --> IBEO  
-       1. ODOM --> INS  
-       1. ODOM --> TRACKS_BOTTOM  
+       2. ODOM --> ROBOT_CENTER  
+       3. ODOM --> GPS  
+       4. ODOM --> IBEO  
+       5. ODOM --> INS  
+       6. ODOM --> TRACKS_BOTTOM
+1. body
+    1. body --> base_arm  
+    1. body --> cogwheel_left  
+    1. body --> supporter  
+    1. body --> hydraulics_bottom  
+    1. body --> cogwheel_right  
+1. base_arm  
+    1. base_arm --> main_arm
+1. main_arm
+    1. main_arm --> loader
+    1. main_arm --> hydraulics_top
+1. loader
+    1. loader --> brackets
+
+
+  
