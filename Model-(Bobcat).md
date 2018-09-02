@@ -41,3 +41,9 @@ The bobcat behaves according the data inserted in the above topics.
     1. 40%
     1. 70%
     1. 100%
+
+## Expected Results:
+1. When configuring /LLC/EFFORTS/Throttle/data then RQT_platform_velocity_monitor/linear/data should be:
+    1. 40% ==> 0.35m/sec
+    1. 70% ==> 1.10m/sec
+    1. 100% ==> 2.10m/sec
