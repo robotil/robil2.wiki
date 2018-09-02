@@ -28,3 +28,16 @@ The bobcat behaves according the data inserted in the above topics.
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT Special:
 `roslaunch robil2rqt PLAT_test.launch`
+
+# Linear driving 
+## How To: 
+1. After running simulation on an empty world:
+`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+1. Launch ROS2Qinetic:
+`roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
+1. Launch RQT Special:
+`roslaunch robil2rqt PLAT_test.launch`
+1. Try to set the /LLC/EFFORTS/Throttle/data to:
+    1. 40%
+    1. 70%
+    1. 100%
