@@ -18,3 +18,13 @@ The bobcat behaves according the data inserted in the above topics.
     1. RQT_platform_velocity_monitor/angular/data
     1. /LLC/EFFORTS/Steering/data
     1. /LLC/EFFORTS/Throttle/data
+# Recordings
+[Bag Files](https://www.dropbox.com/sh/w9ucsbrrd7fn3r7/AABMBTgDExg7ydt7wPraoz8ma?dl=0)
+
+## How To:
+1. After running simulation on an empty world:
+`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+1. Launch ROS2Qinetic:
+`roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
+1. Launch RQT Special:
+`roslaunch robil2rqt PLAT_test.launch`
