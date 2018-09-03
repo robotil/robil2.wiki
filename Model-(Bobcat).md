@@ -72,7 +72,29 @@ The bobcat behaves according the data inserted in the above topics.
     1. -100%
 
 ## Expected Results:
-1. When configuring /LLC/EFFORTS/Throttle/data then RQT_platform_velocity_monitor/linear/data should be:
+1. When configuring /LLC/EFFORTS/Steering/data then RQT_platform_velocity_monitor/angular/data should be:
     1. 40% ==> 0. rad/sec
     1. 70% ==> 0.3 rad/sec
     1. 100% ==> 2.10m/sec
+    1. -40% ==> -0. rad/sec
+    1. -70% ==> -0.3 rad/sec
+    1. -100% ==> -2.10m/sec
+
+# Linear and Steering 
+## How To: 
+1. After running simulation on an empty world:
+`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+1. Launch ROS2Qinetic:
+`roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
+1. Launch RQT Special:
+`roslaunch robil2rqt PLAT_test.launch`
+1. Try to set the (/LLC/EFFORTS/Throttle/data,/LLC/EFFORTS/Steering/data) to:
+    1. (40%, 40%)
+    1. (70%, 70%)
+    1. free
+
+## Expected Results:
+1. When configuring /LLC/EFFORTS/Throttle/data then RQT_platform_velocity_monitor/linear/data should be:
+    1. (40%, 40%) ==> (0.25m/s, 0.14rad/s)
+    1. (70%, 70%) ==> (0.85m/s, 0.67rad/s)
+    1. As expected from a free drive
