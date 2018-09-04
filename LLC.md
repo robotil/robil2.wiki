@@ -17,7 +17,7 @@ Then:
     1. /WPD/Speed/twist/angular/z = 0.2, 0.5, 0.7, -0.2, -0.5, -0.7 rad/sec
     1. Linear= 0.5 m/s and angular: 0.5 rad/sec, -0.2 rad/sec
     1. Linear= -0.5 m/s and angular: -0.5 rad/sec, 0.2 rad/sec
-1. Repeat test in a more challenging environment:
+1. Repeat test in a more challenging environment:  
 `roslaunch live_bobcat bobcat_tracked_static_arm_TestWorld4.launch`
 ## Expected Results
 The bobcat behaves according the data inserted in the above topics.
