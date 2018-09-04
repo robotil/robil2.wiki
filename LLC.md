@@ -7,6 +7,8 @@ This test will check the basic behaviour of the LLC.
 `roslaunch robil2conf frameworkInit.launch`
 1. Launch RQT LLC:
 `roslaunch robil2rqt LLC_test.launch`
+1. Repeat test in a challenging environment:
+`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
 Then:
 1. Publish with a 100 Hz frequency the following speeds:
     1. Linear speed: /WPD/Speed/twist/linear/x
