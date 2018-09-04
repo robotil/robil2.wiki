@@ -27,7 +27,7 @@ The bobcat behaves according the data inserted in the above topics.
     1. /LLC/EFFORTS/Steering/data
     1. /LLC/EFFORTS/Throttle/data
 1. The speed should stabilize around the value requested with a response time of up to 5 seconds
-1. Positive angular speed turns right while negative angular speed turns left
+1. Positive angular speed turns left while negative angular speed turns right
 1. More specific:
     1. Linear 0.5 m/s and angular 0.5 rad/s ==> car moves forward with strong turn right
     1. Linear 0.5 m/s and angular -0.2 rad/s ==> car moves forward with light turn left
