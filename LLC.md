@@ -1,5 +1,5 @@
-# Basic
 This test will check the basic behaviour of the LLC.
+# Test Description
 ## How To:
 1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
