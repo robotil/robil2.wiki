@@ -6,10 +6,8 @@
 `roslaunch robil2conf frameworkInit.launch`
 1. Launch RVIZ for WPD:
 `roslaunch robil2rviz WPD_test.launch`
-1. Launch RQT:  
-`roslaunch robil2rqt WPD_test.launch`
 Then:
-1. Publish with a 100 Hz frequency the following speeds:
+1. From RVIZ toolbar, select the 2D Nav Goal and pin it somewhere in the :
     1. /LLC/EFFORTS/Steering/data = 0.7 (70% effort)
     1. /LLC/EFFORTS/Throttle/data = 0.3 (30% effort)
 1. Repeat with a 100 Hz frequency the following speeds:
