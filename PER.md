@@ -1,4 +1,3 @@
-This test will check the sanity of the location reported by LOC.
 # Test Description
 ## How To:
 1. Run the simulation on a stairs world:  
