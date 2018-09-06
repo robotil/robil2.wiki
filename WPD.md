@@ -11,4 +11,7 @@ Then:
 1. From RVIZ toolbar, select the 2D Nav Goal and pin it somewhere in the ground.
 
 ## Expected Results  
-    1. The bobcat reach the goal
+1. The bobcat reach the goal
+1. Open RQT for WPD: `roslaunch robil2rqt WPD_test.launch` and check that the platform reacts correctly to the input command:   
+    1. /RQT_WPD_command/linear/data --> /RQT_platform_velocity_monitor/linear/data
+    1. /RQT_WPD_command/angular/data --> /RQT_platform_velocity_monitor/angular/data
