@@ -1,4 +1,4 @@
-[Install Robil2](https://github.com/iosp/robil2/wiki/Acceptance-Tests#install-robil2)  
+[Install Robil2](https://github.com/iosp/robil2/wiki/Sanity#install-robil2)  
 [Compilation](https://github.com/iosp/robil2/wiki/Acceptance-Tests#compilation)  
 [Run](https://github.com/iosp/robil2/wiki/Acceptance-Tests#run)  
 [System Sanity (short)](https://github.com/iosp/robil2/wiki/Acceptance-Tests#system-sanity-short)  
