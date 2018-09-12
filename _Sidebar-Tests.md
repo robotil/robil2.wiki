@@ -1,6 +1,6 @@
 [Install Robil2](https://github.com/iosp/robil2/wiki/Sanity#install-robil2)  
 [Compilation](https://github.com/iosp/robil2/wiki/Sanity#compilation)  
-[Run](https://github.com/iosp/robil2/wiki/Acceptance-Tests#run)  
+[Run](https://github.com/iosp/robil2/wiki/Sanity#run)  
 [System Sanity (short)](https://github.com/iosp/robil2/wiki/Acceptance-Tests#system-sanity-short)  
 [System Sanity (long)](https://github.com/iosp/robil2/wiki/Acceptance-Tests#system-sanity-long)  
-[TF Tree ](https://github.com/iosp/robil2/wiki/Acceptance-Tests#tf-tree)
+[TF Tree ](https://github.com/iosp/robil2/wiki/Sanity#tf-tree)
