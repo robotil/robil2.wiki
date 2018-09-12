@@ -3,4 +3,8 @@
 [LLC](https://github.com/iosp/robil2/wiki/LLC)  
 [LOC](https://github.com/iosp/robil2/wiki/LOC)      
 [PER](https://github.com/iosp/robil2/wiki/PER)   
-[WPD](https://github.com/iosp/robil2/wiki/WPD)     
+[WPD](https://github.com/iosp/robil2/wiki/WPD)  
+
+***
+
+[_**Notes**_](https://github.com/iosp/robil2/wiki/Notes)     
