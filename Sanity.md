@@ -83,7 +83,4 @@ We should see the following relationships:
     1. main_arm --> loader
     1. main_arm --> hydraulics_top
 1. loader
-    1. loader --> brackets
-
-
-  
+    1. loader --> brackets  
