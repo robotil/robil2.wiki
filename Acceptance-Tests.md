@@ -8,3 +8,5 @@
 ***
 
 [_**Notes**_](https://github.com/iosp/robil2/wiki/Notes)     
+[[Notes]]  
+[[include ref=_**Notes**_]]
