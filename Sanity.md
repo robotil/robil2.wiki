@@ -15,10 +15,10 @@ No compilation errors
 # Run
 ## How To:  
 1. Simulation:  
-On empty world: `roslaunch live_bobcat bobcat_tracked_empty_world.launch`  
+On empty world: `roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`  
 It is proper to try other worlds:  
 For example on TestWorld4 
-`roslaunch live_bobcat bobcat_tracked_TestWorld4.launch`
+`roslaunch live_bobcat bobcat_tracked_static_arm_TestWorld4.launch`
 1. Robot:  
 `roslaunch robil2conf frameworkInit.launch`
 1. OCU:  
