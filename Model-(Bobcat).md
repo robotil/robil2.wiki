@@ -2,7 +2,7 @@
 This test will check the behaviour of the model isolated from the rest of the software.
 ## How To:
 1. After running simulation on an empty world:  
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT LLC:
@@ -23,7 +23,7 @@ The bobcat behaves according the data inserted in the above topics.
 
 ## How To:
 1. After running simulation on an empty world:  
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT Special:
@@ -32,7 +32,7 @@ The bobcat behaves according the data inserted in the above topics.
 # Linear driving 
 ## How To: 
 1. After running simulation on an empty world:
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT Special:
@@ -58,7 +58,7 @@ The bobcat behaves according the data inserted in the above topics.
 # Steering 
 ## How To: 
 1. After running simulation on an empty world:
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT Special:
@@ -83,7 +83,7 @@ The bobcat behaves according the data inserted in the above topics.
 # Linear and Steering 
 ## How To: 
 1. After running simulation on an empty world:
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROS2Qinetic:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT Special:
