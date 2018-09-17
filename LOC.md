@@ -2,7 +2,7 @@ This test will check the sanity of the location reported by LOC.
 # Test Description
 ## How To:
 1. Run the simulation on a stairs world:  
-`roslaunch live_bobcat bobcat_static_arm_stair_world.launch`
+`roslaunch live_bobcat bobcat_tracked_stair_world.launch`
 1. Launch ROBIL after having commented the LLC:
 `roslaunch robil2conf frameworkInit.launch`
 1. Launch RVIZ for localization:
