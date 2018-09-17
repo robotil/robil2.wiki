@@ -14,7 +14,7 @@ Then:
     1. /LLC/EFFORTS/Throttle/data = 0.3 (30% effort)
 1. Repeat with a 100 Hz frequency the following speeds:
     1. /LLC/EFFORTS/Steering/data = 0.5 (50% effort)
-    1. /LLC/EFFORTS/Throttle/data = 0.5*sin(i/100*2*3.14*1)
+    1. /LLC/EFFORTS/Throttle/data = 0.5*sin(i/100x2x3.14x1)
 
 ## Expected Results  
 RVIZ displays:  
