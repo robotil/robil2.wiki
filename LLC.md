@@ -8,7 +8,7 @@ This test will check the basic behaviour of the LLC.
 1. Launch RQT LLC:
 `roslaunch robil2rqt LLC_test.launch`
 1. Repeat test in a challenging environment:  
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_TestWorld.launch`
 Then:
 1. Publish with a 100 Hz frequency the following speeds:
     1. Linear speed: /WPD/Speed/twist/linear/x
@@ -18,7 +18,7 @@ Then:
     1. Linear= 0.5 m/s and angular: 0.5 rad/sec, -0.2 rad/sec
     1. Linear= -0.5 m/s and angular: -0.5 rad/sec, 0.2 rad/sec
 1. Repeat test in a more challenging environment:  
-`roslaunch live_bobcat bobcat_tracked_static_arm_TestWorld4.launch`
+`roslaunch live_bobcat bobcat_tracked_TestWorld4.launch`
 ## Expected Results
 The bobcat behaves according the data inserted in the above topics.
 1. The relevant graphs are:
