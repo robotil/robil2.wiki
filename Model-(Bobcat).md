@@ -3,7 +3,7 @@ This test will check the behaviour of the model isolated from the rest of the so
 ## How To:
 1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch ROS2Qinetic:
+1. Launch platform only (robot with LLI):
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT LLC:
 `roslaunch robil2rqt LLC_test.launch`
@@ -24,18 +24,18 @@ The bobcat behaves according the data inserted in the above topics.
 ## How To:
 1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch ROS2Qinetic:
+1. Launch platform only (robot with LLI):
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
-1. Launch RQT Special:
+1. Launch RQT LLC:
 `roslaunch robil2rqt PLAT_test.launch`
 
 # Linear driving 
 ## How To: 
 1. After running simulation on an empty world:
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch ROS2Qinetic:
+1. Launch platform only (robot with LLI):
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
-1. Launch RQT Special:
+1. Launch RQT LLC:
 `roslaunch robil2rqt PLAT_test.launch`
 1. Try to set the /LLC/EFFORTS/Throttle/data to:
     1. 40%
@@ -59,9 +59,9 @@ The bobcat behaves according the data inserted in the above topics.
 ## How To: 
 1. After running simulation on an empty world:
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch ROS2Qinetic:
+1. Launch Launch platform only:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
-1. Launch RQT Special:
+1. Launch RQT LLC:
 `roslaunch robil2rqt PLAT_test.launch`
 1. Try to set the /LLC/EFFORTS/Steering/data to:
     1. 40%
@@ -84,9 +84,9 @@ The bobcat behaves according the data inserted in the above topics.
 ## How To: 
 1. After running simulation on an empty world:
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch ROS2Qinetic:
+1. Launch platform only:
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
-1. Launch RQT Special:
+1. Launch RQT LLC:
 `roslaunch robil2rqt PLAT_test.launch`
 1. Try to set the (/LLC/EFFORTS/Throttle/data,/LLC/EFFORTS/Steering/data) to:
     1. (40%, 40%)
