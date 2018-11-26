@@ -3,7 +3,7 @@ This test will check the behaviour of the model isolated from the rest of the so
 ## How To:
 1. After running simulation on an empty world:  
 `roslaunch live_bobcat bobcat_tracked_empty_world.launch`
-1. Launch platform only (robot with LLI):
+1. Launch platform only (robot with LLI): 
 `roslaunch robil2conf frameworkInit_Platform_LLI_Test.launch`
 1. Launch RQT LLC:
 `roslaunch robil2rqt LLC_test.launch`
