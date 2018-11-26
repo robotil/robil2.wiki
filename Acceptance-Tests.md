@@ -6,7 +6,7 @@
 [WPD](https://github.com/iosp/robil2/wiki/WPD)  
 
 ***
-
+[DRONE](https://github.com/iosp/robil2/wiki/DRONE)
+***
 [_**Notes**_](https://github.com/iosp/robil2/wiki/Notes)     
 [[Notes]]  
-[[include ref=_**Notes**_]]
