@@ -75,10 +75,10 @@ The bobcat behaves according the data inserted in the above topics.
 1. When configuring /LLC/EFFORTS/Steering/data then RQT_platform_velocity_monitor/angular/data should be:
     1. 40% ==> 0. rad/sec
     1. 70% ==> 0.3 rad/sec
-    1. 100% ==> 2.10m/sec
+    1. 100% ==> 1.50m/sec
     1. -40% ==> -0. rad/sec
     1. -70% ==> -0.3 rad/sec
-    1. -100% ==> -2.10m/sec
+    1. -100% ==> -1.50m/sec
 
 # Linear and Steering 
 ## How To: 
