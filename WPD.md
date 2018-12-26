@@ -39,7 +39,7 @@ Then:
 # Several obstacles avoidance
 ## How To:
 1. Run the simulation on an empty world:  
-`roslaunch live_bobcat bobcat_tracked_static_arm_empty_world.launch`
+`roslaunch live_bobcat bobcat_tracked_empty_world.launch`
 1. Launch ROBIL:  
 `roslaunch robil2conf frameworkInit.launch`
 1. Launch RVIZ for WPD:  
