@@ -4,6 +4,7 @@
 [LOC](https://github.com/iosp/robil2/wiki/LOC)      
 [PER](https://github.com/iosp/robil2/wiki/PER)   
 [WPD](https://github.com/iosp/robil2/wiki/WPD)  
+[Navigation](https://github.com/iosp/robil2/wiki/Navigation)
 
 ***
 [DRONE](https://github.com/iosp/robil2/wiki/DRONE)
